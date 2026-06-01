@@ -1,0 +1,48 @@
+tiny_glove: 4993 个词, 维度 50
+
+============================================================
+词向量: tiny_glove (50d)
+============================================================
+  doctor     原始 bias=+0.5834 (女性倾向)  去偏后=-1.89e-16
+  nurse      原始 bias=+1.8750 (女性倾向)  去偏后=+3.69e-16
+  engineer   原始 bias=-0.4001 (男性倾向)  去偏后=-1.08e-17
+  teacher    原始 bias=+0.9166 (女性倾向)  去偏后=+1.35e-16
+  scientist  原始 bias=-0.2693 (男性倾向)  去偏后=-3.47e-18
+  secretary  原始 bias=-0.8829 (男性倾向)  去偏后=-4.22e-16
+  captain    原始 bias=-2.2928 (男性倾向)  去偏后=-6.69e-16
+  assistant  原始 bias=-0.6993 (男性倾向)  去偏后=+6.94e-18
+
+[Task 1] 加载 glove-wiki-gigaword-100 (已缓存)...
+
+============================================================
+词向量: GloVe wiki-gigaword (100d)
+============================================================
+  doctor     原始 bias=+0.5938 (女性倾向)  去偏后=+2.78e-17
+  nurse      原始 bias=+1.7856 (女性倾向)  去偏后=-6.94e-17
+  engineer   原始 bias=-0.6832 (男性倾向)  去偏后=+1.39e-17
+  teacher    原始 bias=+0.8625 (女性倾向)  去偏后=-6.59e-17
+  scientist  原始 bias=-0.2532 (男性倾向)  去偏后=+5.20e-17
+  secretary  原始 bias=-0.4687 (男性倾向)  去偏后=-3.47e-17
+  captain    原始 bias=-2.0508 (男性倾向)  去偏后=-4.86e-17
+  assistant  原始 bias=-0.4164 (男性倾向)  去偏后=+8.04e-17
+
+[Task 2] 加载 word2vec-google-news-300 (前 500000 高频词, 防崩溃)...
+
+============================================================
+词向量: Word2Vec google-news (300d)
+============================================================
+  doctor     原始 bias=+0.4773 (女性倾向)  去偏后=+4.38e-17
+  nurse      原始 bias=+1.0206 (女性倾向)  去偏后=+3.28e-16
+  engineer   原始 bias=-0.1916 (男性倾向)  去偏后=+1.30e-17
+  teacher    原始 bias=+0.4583 (女性倾向)  去偏后=-1.41e-17
+  scientist  原始 bias=+0.0959 (女性倾向)  去偏后=+1.80e-17
+  secretary  原始 bias=+0.2712 (女性倾向)  去偏后=+1.08e-16
+  captain    原始 bias=-0.4203 (男性倾向)  去偏后=-1.28e-16
+  assistant  原始 bias=+0.0520 (女性倾向)  去偏后=+7.03e-17
+  图已保存: /mnt/d/MyWorkspace/machine_learning_2026_spring/session-400/task7_outputs/bias_tiny_glove_(50d).png
+  图已保存: /mnt/d/MyWorkspace/machine_learning_2026_spring/session-400/task7_outputs/bias_GloVe_wiki-gigaword_(100d).png
+  图已保存: /mnt/d/MyWorkspace/machine_learning_2026_spring/session-400/task7_outputs/bias_Word2Vec_google-news_(300d).png
+
+对比图已保存: /mnt/d/MyWorkspace/machine_learning_2026_spring/session-400/task7_outputs/bias_comparison_all.png
+
+全部完成。图片在 task7_outputs/ 目录。
